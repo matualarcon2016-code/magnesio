@@ -1,16 +1,16 @@
 // Magnesio service worker: keeps the app working without a connection.
 // When you change any app file, bump VERSION so phones pick up the new copy.
-const VERSION = 'magnesio-v1';
+const VERSION = 'magnesio-v2';
 const FONT_CACHE = 'magnesio-fonts';
 const APP_FILES = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/maskable-512.png',
-  './icons/apple-touch-icon.png',
-  './icons/favicon-32.png'
+  './icon-192.png',
+  './icon-512.png',
+  './maskable-512.png',
+  './apple-touch-icon.png',
+  './favicon-32.png'
 ];
 
 self.addEventListener('install', (event) => {
